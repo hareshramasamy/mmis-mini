@@ -1,0 +1,5 @@
+assetCode,name,location,status
+TRN-005,Train Engine Delta,Platform 4,ACTIVE
+COMP-005,Brake System B,Workshop A,ACTIVE
+COMP-006,Electrical Panel 1,Station Building,ACTIVE
+TRN-006,Train Engine Epsilon,Platform 5,INACTIVE
